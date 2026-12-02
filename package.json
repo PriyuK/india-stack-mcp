@@ -1,0 +1,53 @@
+{
+  "name": "india-stack-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that gives Claude, Cursor and other AI assistants Indian lookups: IFSC, pincode, GSTIN, PAN, UPI ID and holidays.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "vitest run",
+    "test:live": "LIVE=1 vitest run",
+    "prepublishOnly": "npm run build && npm test",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "india",
+    "ifsc",
+    "pincode",
+    "gst",
+    "gstin",
+    "pan",
+    "upi",
+    "claude",
+    "cursor",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "bin": {
+    "india-stack-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PriyuK/india-stack-mcp.git"
+  }
+}
